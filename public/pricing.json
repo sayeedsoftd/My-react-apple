@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "Basic Plan",
+    "price": 20,
+    "currency": "USD",
+    "duration": "1 Month",
+    "features": [
+      "Access to gym floor (cardio + weights)",
+      "Locker room access",
+      "Free water refill"
+    ],
+    "description": "Best for beginners or casual users"
+  },
+  {
+    "id": 2,
+    "name": "Standard Plan",
+    "price": 50,
+    "currency": "USD",
+    "duration": "3 Months",
+    "features": [
+      "Full gym access (all equipment)",
+      "1 free personal training session per month",
+      "Access to group classes (yoga, Zumba, HIIT)",
+      "Locker room + shower facility"
+    ],
+    "description": "Good for regular fitness enthusiasts"
+  },
+  {
+    "id": 3,
+    "name": "Premium Plan",
+    "price": 90,
+    "currency": "USD",
+    "duration": "6 Months",
+    "features": [
+      "Unlimited gym & group class access",
+      "3 free personal training sessions",
+      "Nutrition & diet consultation once per month",
+      "Free branded gym t-shirt"
+    ],
+    "description": "Perfect for committed members"
+  },
+  {
+    "id": 4,
+    "name": "Annual VIP Plan",
+    "price": 150,
+    "currency": "USD",
+    "duration": "12 Months",
+    "features": [
+      "24/7 gym access",
+      "Unlimited group classes",
+      "1-on-1 personal trainer (4 sessions per month)",
+      "Free supplements starter pack",
+      "VIP lounge access"
+    ],
+    "description": "Best value for long-term fitness"
+  }
+]
